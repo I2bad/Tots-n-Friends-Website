@@ -1,0 +1,27 @@
+:root { --blog-accent: var(--yellow); --blog-line: var(--paper-2); }
+.blog-header { border-bottom: 1px solid var(--blog-line); }
+.blog-header-row { min-height: 72px; display: flex; flex-wrap: wrap; padding-block: 12px; justify-content: space-between; align-items: center; gap: 10px 20px; }
+.blog-brand { display: inline-flex; min-height: 44px; align-items: center; gap: 12px; color: var(--ink); font-weight: 700; text-decoration: none; }
+.blog-brand img { width: 44px; height: 44px; object-fit: contain; }
+.blog-header nav { display: flex; align-items: center; gap: 16px; }
+.blog-header nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); }
+.blog-header nav a[aria-current="page"] { text-decoration: none; font-weight: 700; }
+.blog-hero { padding-block: clamp(44px, 8vw, 96px); background: radial-gradient(ellipse at top right, color-mix(in srgb, var(--blog-accent) 27%, transparent), transparent 68%); border-bottom: 1px solid var(--blog-line); }
+.blog-hero h1 { max-width: 17ch; font-size: clamp(2.35rem, 6vw, 4.65rem); }
+.blog-hero p { max-width: 60ch; margin: 16px 0 0; color: var(--ink-2); }
+.blog-crumb { display: inline-flex; min-height: 44px; align-items: center; margin-bottom: 12px; }
+.blog-reading { width: min(calc(100% - 36px), 67ch); margin-inline: auto; padding-block: clamp(30px, 6vw, 70px); }
+.blog-reading > section + section { margin-top: 32px; }
+.blog-reading h2 { font-size: clamp(1.5rem, 3.2vw, 2.05rem); }
+.blog-reading p { margin: 12px 0 0; line-height: 1.65; }
+.blog-reading a:not(.btn), .blog-post-card h2 a { text-underline-offset: .2em; }
+.blog-checklist { border-left: 3px solid var(--blog-accent); padding: 20px clamp(16px, 4vw, 28px); background: var(--card); border-radius: 0 14px 14px 0; }
+.blog-checklist ul { padding-left: 1.15em; margin: 12px 0 0; }
+.blog-checklist li + li { margin-top: 6px; }
+.blog-visit .btn { margin-top: 18px; }
+.blog-index { padding-block: clamp(30px, 7vw, 80px); }
+.blog-post-card { max-width: 46rem; padding: clamp(22px, 5vw, 38px); background: var(--card); border: 1px solid var(--blog-line); border-top: 4px solid var(--blog-accent); border-radius: 18px; }
+.blog-post-card h2 { font-size: clamp(1.7rem, 4vw, 2.45rem); }
+.blog-post-card p { color: var(--ink-2); margin: 12px 0 0; }
+.blog-footer { padding-block: 22px; border-top: 1px solid var(--blog-line); color: var(--ink-2); }
+.blog-footer p { margin: 0; }

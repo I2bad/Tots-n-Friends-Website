@@ -31,6 +31,16 @@
       "source": "/programmes.html",
       "destination": "/programmes",
       "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/infant-care-visit-checklist-jenjarom.html",
+      "destination": "/blog/infant-care-visit-checklist-jenjarom",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -53,6 +63,14 @@
     {
       "source": "/programmes",
       "destination": "/programmes.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/blog/infant-care-visit-checklist-jenjarom",
+      "destination": "/blog/infant-care-visit-checklist-jenjarom.html"
     }
   ],
   "headers": [

@@ -2,7 +2,15 @@
 # Knows the same clean links as the live site (see vercel.json).
 import http.server, os
 ROOT = os.path.dirname(os.path.abspath(__file__))
-ROUTES = {"/contact": "/contact.html", "/philosophy": "/parents.html", "/timeline": "/story.html", "/progress": "/progress.html", "/programmes": "/programmes.html"}
+ROUTES = {
+    "/contact": "/contact.html",
+    "/philosophy": "/parents.html",
+    "/timeline": "/story.html",
+    "/progress": "/progress.html",
+    "/programmes": "/programmes.html",
+    "/blog": "/blog.html",
+    "/blog/infant-care-visit-checklist-jenjarom": "/blog/infant-care-visit-checklist-jenjarom.html",
+}
 
 class H(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *a, **k): super().__init__(*a, directory=ROOT, **k)
