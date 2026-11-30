@@ -713,7 +713,9 @@ if (!reduce && /^https?:$/.test(location.protocol) && history.pushState) {
     busy = false;
   };
 
+  // Parent guides have their own styles and metadata, so load the full document.
   const internal = (a) => a && /^https?:$/.test(a.protocol) && a.origin === location.origin && !a.target &&
+    !/^\/blog(?:\/|$)/.test(a.pathname) &&
     !a.hasAttribute('download') && !(a.pathname === location.pathname && a.search === location.search);
   for (const ev of ['pointerenter', 'touchstart', 'focusin']) {
     document.addEventListener(ev, (e) => { const a = e.target.closest?.('a[href]'); if (internal(a)) load(a.href).catch(() => {}); }, { capture: true, passive: true });
