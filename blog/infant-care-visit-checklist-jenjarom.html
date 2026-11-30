@@ -14,9 +14,10 @@
   <link rel="icon" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="/styles.css?v=20261127-select">
   <link rel="stylesheet" href="/blog.css">
+  <script src="/main.js?v=20261130-blog-menu" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,24 +40,74 @@
   }
   </script>
 </head>
-<body>
+<body class="blog-page">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
     <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-sound-on" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></symbol>
+    <symbol id="i-sound-off" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM16 9l5 6m0-6-5 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   </svg>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="blog-header">
-    <div class="wrap blog-header-row">
-      <a class="blog-brand" href="/"><img src="/images/logo.webp" alt="" width="44" height="44">Tots &amp; Friends Childcare Centre</a>
-      <nav aria-label="Main">
-        <a href="/blog">Parent guides</a>
-        <a href="/programmes">Programmes</a>
-        <a href="/contact">Visit us</a>
-      </nav>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/images/logo.webp" alt="Tots &amp; Friends Childcare Centre — home" width="240" height="150"></a>
+    <nav class="desktop-nav" aria-label="Main">
+      <ul class="nav-links">
+        <li><a class="nav-link nav-link--home" href="/">Home</a></li>
+        <li><a class="nav-link nav-link--programmes" href="/programmes">Programmes</a></li>
+        <li>
+          <details class="nav-group nav-group--parents" name="desktop-nav">
+            <summary class="nav-link">For Parents</summary>
+            <ul class="nav-panel">
+              <li><a href="/philosophy"><strong>Why Play Matters</strong><span>How children learn through play</span></a></li>
+              <li><a href="/progress"><strong>Progress Check</strong><span>For toddlers aged 2–3</span></a></li>
+              <li><a href="/blog"><strong>Parent Guides</strong><span>Tips for choosing childcare</span></a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a class="nav-link nav-link--story" href="/timeline">Our Story</a></li>
+        <li><a class="nav-link nav-link--visit" href="/contact">Visit &amp; Enrol</a></li>
+      </ul>
+    </nav>
+    <div class="nav-end">
+      <button class="sound-btn" type="button" data-sound aria-pressed="false" aria-label="Sound"><svg class="i sound-on" aria-hidden="true"><use href="#i-sound-on"/></svg><svg class="i sound-off" aria-hidden="true"><use href="#i-sound-off"/></svg><span class="sound-label">Sound</span></button>
+      <a class="btn btn-primary btn-sm nav-cta" href="/contact">Book a visit</a>
+      <button class="menu-btn" type="button" popovertarget="menu" aria-label="Menu"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
-  </header>
+  </div>
+</header>
+
+<div id="menu" popover role="dialog" aria-modal="true" aria-label="Mobile menu">
+  <div class="menu-top">
+    <button class="menu-back" type="button" hidden>Back</button>
+    <button class="menu-btn menu-close" type="button" autofocus popovertarget="menu" popovertargetaction="hide" aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <nav aria-label="Main">
+    <ul class="menu-links" id="menu-root">
+      <li><a class="nav-link nav-link--home" href="/">Home</a></li>
+      <li><a class="nav-link nav-link--programmes" href="/programmes">Programmes</a></li>
+      <li><button class="nav-link nav-group--parents" type="button" data-menu-topic aria-controls="menu-parents">For Parents</button></li>
+      <li><a class="nav-link nav-link--story" href="/timeline">Our Story</a></li>
+      <li><a class="nav-link nav-link--visit" href="/contact">Visit &amp; Enrol</a></li>
+    </ul>
+    <section class="menu-topic nav-group nav-group--parents" id="menu-parents" aria-labelledby="menu-title-parents" hidden>
+      <h2 id="menu-title-parents">For Parents</h2>
+      <ul class="nav-panel">
+        <li><a href="/philosophy"><strong>Why Play Matters</strong><span>How children learn through play</span></a></li>
+        <li><a href="/progress"><strong>Progress Check</strong><span>For toddlers aged 2–3</span></a></li>
+        <li><a href="/blog"><strong>Parent Guides</strong><span>Tips for choosing childcare</span></a></li>
+      </ul>
+    </section>
+  </nav>
+  <div class="menu-foot">
+    <a class="btn btn-primary btn-sm nav-cta" href="/contact">Book a visit</a>
+    <button class="sound-btn" type="button" data-sound aria-pressed="false" aria-label="Sound"><svg class="i sound-on" aria-hidden="true"><use href="#i-sound-on"/></svg><svg class="i sound-off" aria-hidden="true"><use href="#i-sound-off"/></svg><span class="sound-label">Sound</span></button>
+  </div>
+</div>
   <main id="main" tabindex="-1">
     <article class="blog-post">
       <header>

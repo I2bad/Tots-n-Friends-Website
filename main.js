@@ -606,7 +606,7 @@ document.fonts?.ready.then(() => { sizers.forEach((fn) => fn()); onScroll(); });
    still, so heavy work cannot make it jank), then the bands lift off to reveal the new page.
    The network only has to beat the sweep (about 1s), and hovering a link starts the fetch early.
    Anything unexpected falls back to a normal page load. */
-if (!reduce && /^https?:$/.test(location.protocol) && history.pushState) {
+if (!reduce && /^https?:$/.test(location.protocol) && history.pushState && !document.body.matches('.blog-page')) { // guides have their own styles: leave them with a full load
   const IN = 480, STEP = 132, OUT = 650; // ms: cover (per band, gap between bands), reveal. Cover total = IN + 4 * STEP, about 1s
   const HOLD = -22;                      // vh: where the bands rest while the screen is covered
   const H = 128;                         // vh: band height
