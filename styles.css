@@ -1359,3 +1359,6 @@ html.js .cta-card.in .cta-rainbow path { stroke-dashoffset: 0; }
   .avatar, .socials a, .round-btn, .done-ic, .info-ic,
   .day-ruler li::before, .day-sun, .day-moon, .walk-dot { corner-shape: round; }
 }
+
+/* Chinese testimonials: Noto Sans SC (loaded on the home page for just those characters) */
+.quote blockquote:lang(zh-Hans) { font-family: "Noto Sans SC", var(--font-body); }
