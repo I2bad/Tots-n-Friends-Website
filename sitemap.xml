@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tnf.tpi.edu.my/</loc></url>
-  <url><loc>https://tnf.tpi.edu.my/programmes</loc></url>
-  <url><loc>https://tnf.tpi.edu.my/timeline</loc></url>
-  <url><loc>https://tnf.tpi.edu.my/philosophy</loc></url>
-  <url><loc>https://tnf.tpi.edu.my/progress</loc></url>
-  <url><loc>https://tnf.tpi.edu.my/contact</loc></url>
-  <url><loc>https://tnf.tpi.edu.my/blog</loc></url>
-  <url><loc>https://tnf.tpi.edu.my/blog/infant-care-visit-checklist-jenjarom</loc></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://tnf.tpi.edu.my/sitemap-pages.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tnf.tpi.edu.my/sitemap-infant-care-visit-checklist-jenjarom.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tnf.tpi.edu.my/sitemap-half-day-full-day-daycare-jenjarom.xml</loc>
+  </sitemap>
+</sitemapindex>

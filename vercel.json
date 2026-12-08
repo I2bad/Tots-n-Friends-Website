@@ -41,6 +41,11 @@
       "source": "/blog/infant-care-visit-checklist-jenjarom.html",
       "destination": "/blog/infant-care-visit-checklist-jenjarom",
       "permanent": true
+    },
+    {
+      "source": "/blog/half-day-full-day-daycare-jenjarom.html",
+      "destination": "/blog/half-day-full-day-daycare-jenjarom",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -71,6 +76,10 @@
     {
       "source": "/blog/infant-care-visit-checklist-jenjarom",
       "destination": "/blog/infant-care-visit-checklist-jenjarom.html"
+    },
+    {
+      "source": "/blog/half-day-full-day-daycare-jenjarom",
+      "destination": "/blog/half-day-full-day-daycare-jenjarom.html"
     }
   ],
   "headers": [

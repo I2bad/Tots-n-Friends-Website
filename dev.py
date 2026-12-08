@@ -10,6 +10,7 @@ ROUTES = {
     "/programmes": "/programmes.html",
     "/blog": "/blog.html",
     "/blog/infant-care-visit-checklist-jenjarom": "/blog/infant-care-visit-checklist-jenjarom.html",
+    "/blog/half-day-full-day-daycare-jenjarom": "/blog/half-day-full-day-daycare-jenjarom.html",
 }
 
 class H(http.server.SimpleHTTPRequestHandler):
