@@ -1,3 +1,23 @@
+
+// Use categories only. Never include form values, URLs or message text.
+const entryPage = location.pathname === '/' ? 'home' :
+  ['/contact','/programmes','/story','/parents','/progress','/blog'].includes(location.pathname)
+    ? location.pathname.slice(1) : 'other';
+const refHost = document.referrer ? new URL(document.referrer).hostname : '';
+const sourceGroup = refHost === 'tpi.edu.my' ? 'sister_school' :
+  refHost === location.hostname ? 'internal' :
+  /^(www[.])?google[.]com([.]my)?$/.test(refHost) ? 'google' :
+  refHost ? 'referral' : 'unknown';
+function recordAction(event) {
+  (window.dataLayer ||= []).push({event, school: 'tnf', entry_page: entryPage, referrer_group: sourceGroup});
+}
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href]');
+  if (!link) return;
+  if (link.hostname === 'wa.me') recordAction('whatsapp_click');
+  else if (link.protocol === 'tel:') recordAction('phone_click');
+  else if (link.hostname === 'tpi.edu.my') recordAction('sister_school_click');
+});
 // Tots & Friends — shared behaviour. No libraries.
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp01 = (n) => Math.min(Math.max(n, 0), 1);
@@ -526,6 +546,7 @@ function init(root) {
       const url = 'https://wa.me/60173078621?text=' + encodeURIComponent(text);
       waLink.href = url;
       window.open(url, '_blank', 'noopener');
+      recordAction('whatsapp_form_open');
       sfx.chime();
       form.hidden = true;
       done.hidden = false;
