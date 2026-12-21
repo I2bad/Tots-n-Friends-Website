@@ -11,6 +11,7 @@ ROUTES = {
     "/blog": "/blog.html",
     "/blog/infant-care-visit-checklist-jenjarom": "/blog/infant-care-visit-checklist-jenjarom.html",
     "/blog/half-day-full-day-daycare-jenjarom": "/blog/half-day-full-day-daycare-jenjarom.html",
+    "/blog/toddler-class-or-kindergarten-age-2-jenjarom": "/blog/toddler-class-or-kindergarten-age-2-jenjarom.html",
 }
 
 class H(http.server.SimpleHTTPRequestHandler):

@@ -78,3 +78,6 @@
 @media print { .blog-arch { display: none; } }
 .blog-page main { padding-top: 64px; } /* the site menu floats over the page */
 .blog-page .blog-post { padding-top: clamp(20px, 3vw, 40px); }
+.blog-reading table { width: 100%; margin-top: 16px; border-collapse: collapse; text-align: left; line-height: 1.5; }
+.blog-reading :is(th, td) { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--blog-line); text-align: left; vertical-align: top; }
+.blog-reading h3 { margin: 24px 0 0; font-size: 1.15rem; }
