@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/blog/taska-or-daycare-jenjarom.html",
+      "destination": "/blog/taska-or-daycare-jenjarom",
+      "permanent": true
+    },
+    {
       "source": "/blog/toddler-class-or-kindergarten-age-2-jenjarom.html",
       "destination": "/blog/toddler-class-or-kindergarten-age-2-jenjarom",
       "permanent": true
@@ -54,6 +59,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/blog/taska-or-daycare-jenjarom",
+      "destination": "/blog/taska-or-daycare-jenjarom.html"
+    },
     {
       "source": "/blog/toddler-class-or-kindergarten-age-2-jenjarom",
       "destination": "/blog/toddler-class-or-kindergarten-age-2-jenjarom.html"
